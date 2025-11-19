@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Drone Safety Quiz Redirect</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Loading quiz…</h1>
+    <p>If nothing happens, please refresh this page.</p>
+  </div>
+
+  <script>
+    // TODO: replace these with your REAL quiz URLs
+    const links = [
+      "https://example.com/quizA", // Version 1
+      "https://example.com/quizB", // Version 2
+      "https://example.com/quizC", // Version 3
+      "https://example.com/quizD", // Version 4
+      "https://example.com/quizE", // Version 5
+      "https://example.com/quizF", // Version 6
+      "https://example.com/quizG", // Version 7
+      "https://example.com/quizH", // Version 8
+      "https://example.com/quizI", // Version 9
+      "https://example.com/quizJ"  // Version 10
+    ];
+
+    // Pick a random quiz URL
+    const n = Math.floor(Math.random() * links.length);
+    const target = links[n];
+
+    // Redirect
+    window.location.href = target;
+  </script>
+</body>
+</html>
